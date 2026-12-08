@@ -1,0 +1,8 @@
+# Local build toolchain (JDK, Gradle, Android SDK) — never commit
+/tools/
+
+# APKs at the workspace root (the app APK lives in src/dist/)
+/*.apk
+
+# Build logs
+/*.log
